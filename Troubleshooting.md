@@ -30,7 +30,7 @@ Your CPU may not be powerful enough to run the RSP plugins `cxd4 SSSE3` or `z64`
 ## Plugins
 
 ### Plugin Configuration Menus are empty
-The control defaults are loaded from `mupen64plus.cfg` in `C:\Users\[username]\AppData\Roaming\Mupen64Plus\`. Set your Paths and select your Plugins, then lauch a game and the defaults will be automatically created.
+The control defaults are loaded from `mupen64plus.cfg` in `C:\Users\[username]\AppData\Roaming\Mupen64Plus\`. Set your Paths and select your Plugins, then press the `Generate Button` or lauch a game and the defaults will be automatically created.
 
 &nbsp;
 
