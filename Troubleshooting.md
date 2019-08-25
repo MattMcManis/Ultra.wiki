@@ -1,13 +1,11 @@
 ## Notice: mupen64plus.cfg not found.
-Mupen64Plus has not yet created the `mupen64plus.cfg` in `C:\Users\<username>\AppData\Roaming\Mupen64Plus\`.   
-Run `mupen64plus-ui-console.exe` or lauch a game and it will be automatically created.
+Mupen64Plus has not yet created the `mupen64plus.cfg` in `C:\Users\<username>\AppData\Roaming\Mupen64Plus\`. Run `mupen64plus-ui-console.exe` or lauch a game and it will be automatically created.
 
 ## Generate Button Error
 You need the `m64p_test_rom.v64` in the Mupen64Plus root folder. If you don't have it, you can instead launch any game to generate the selected plugin defaults.
 
 ## Plugin Configuration Menus are empty
-The control defaults are loaded from `mupen64plus.cfg` in `C:\Users\[username]\AppData\Roaming\Mupen64Plus\`.  
-Set your Paths and select your Plugins, then lauch a game and the defaults will be automatically created.
+The control defaults are loaded from `mupen64plus.cfg` in `C:\Users\[username]\AppData\Roaming\Mupen64Plus\`. Set your Paths and select your Plugins, then lauch a game and the defaults will be automatically created.
 
 ## Game only shows black screen
 Your graphics card may not be compatible with the Video Plugin `GLideN64`. Try switching to `Glide64mk2` or `Rice`.
