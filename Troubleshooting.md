@@ -1,0 +1,31 @@
+* **Notice: mupen64plus.cfg not found.**
+    * Mupen64Plus has not yet created the `mupen64plus.cfg` in `C:\Users\<username>\AppData\Roaming\Mupen64Plus\`. Run `mupen64plus-ui-console.exe` or lauch a game and it will be automatically created.
+
+* **Generate Button Error**
+    * You need the `m64p_test_rom.v64` in the Mupen64Plus root folder. If you don't have it, you can instead launch any game to generate the selected plugin defaults.
+
+* **Plugin Configuration Menus are empty**
+    * The control defaults are loaded from `mupen64plus.cfg` in `C:\Users\[username]\AppData\Roaming\Mupen64Plus\`. Set your Paths and select your Plugins, then lauch a game and the defaults will be automatically created.
+
+* **Game only shows black screen**
+    * Your graphics card may not be compatible with the Video Plugin `GLideN64`. Try switching to `Glide64mk2` or `Rice`.
+
+* **Game shows black borders**
+    * That is how the game was originally made. Some games have them and others don't.
+
+* **Configs not working after moving files to subfolder**
+    * You need to have `Ultra.exe`, `mupen64plus.dll`, all Plugins `.dll`'s' and their config `.ini`'s in the same folder. If you create a subfolder, such as `\plugins` to put the `.dll`'s in, you need to move the Plugin config `.ini`'s to the Config folder `C:\Users\<username>\AppData\Roaming\Mupen64Plus\` in order for Mupen64Plus to see them. You cannot put the config `.ini`'s in the `\plugins` subfolder.
+
+* **Game is slow**
+    * If using the Video Plugin `GLideN64`, lower the graphics settings `Multisampling: 0`, `Max Anisotropy: 0-8`, `FXAA: off`, `Enable HW Lighting: off`.
+    * Your graphics card may not be powerful enough to run the Video Plugin `GLideN64`, try switching to `Rice`.
+    * Your CPU may not be powerful enough to run the RSP plugins `cxd4 SSSE3` or `z64`, try switching to `RSP HLE`.
+
+* **Vsync not working**
+    * Add `Ultra.exe` to your Graphics Card Control Panel Program Settings and enable Vsync there.
+
+* **Audio crackles**
+    * Open the Audio Plugin Configuration Window. Set `Primary Buffer Target` to `4096`, `Secondary Buffer Size` to `2048`, `Resample: trivial`, check `Audio Sync`, click Save.
+
+* **Can't map custom gamepad buttons**
+    * Mapping gamepad buttons is not available at this time. Only mapping keyboard keys or `Fully Automatic` for gamepad is available.
