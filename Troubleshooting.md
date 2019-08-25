@@ -1,3 +1,10 @@
+* [Config](#config)
+* [Game](#game)
+* [Plugins](#plugins)
+* [Video](#video)
+* [Audio](#audio)
+* [Controls](#controls)
+
 ## Config
 
 ### Notice: mupen64plus.cfg not found.
@@ -47,7 +54,7 @@ Open the Audio Plugin Configuration Window. Set `Primary Buffer Target` to `4096
 
 &nbsp;
 
-## Controller
+## Controls
 
 ### Can't map custom gamepad buttons
 Mapping gamepad buttons is not available at this time. Only mapping keyboard keys or `Fully Automatic` for gamepad is available.
