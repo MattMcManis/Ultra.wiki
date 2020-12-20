@@ -11,7 +11,7 @@
 Mupen64Plus has not yet created the `mupen64plus.cfg` in `C:\Users\<username>\AppData\Roaming\Mupen64Plus\`. Run `mupen64plus-ui-console.exe` or lauch a game and it will be automatically created.
 
 ### Configs not working after moving files to subfolder
-You need to have `Ultra.exe`, `mupen64plus.dll`, all Plugins `.dll`'s' and their config `.ini`'s in the same folder. If you create a subfolder, such as `\plugins` to put the `.dll`'s in, you need to move the Plugin config `.ini`'s to the Config folder `C:\Users\<username>\AppData\Roaming\Mupen64Plus\` in order for Mupen64Plus to see them. You cannot put the config `.ini`'s in the `\plugins` subfolder.
+You need to have `Ultra.exe`, `mupen64plus.dll`, all Plugins `.dll`'s' and their config `.ini`'s in the same folder. If you create a subfolder, such as `\plugins` to put the `.dll`'s in, you need to move the Plugin config `.ini`'s to the Config folder `C:\Users\<username>\AppData\Roaming\Mupen64Plus\` in order for Mupen64Plus to detect them. You cannot put the config `.ini`'s in the `\plugins` subfolder.
 
 ### Generate Button Error
 You need the `m64p_test_rom.v64` in the Mupen64Plus root folder. If you don't have it, you can instead launch any game to generate the selected plugin defaults.
