@@ -21,9 +21,11 @@ You need the `m64p_test_rom.v64` in the Mupen64Plus root folder. If you don't ha
 ## Game
 
 ### Game is slow
-If using the Video Plugin `GLideN64`, lower the graphics settings `Multisampling: 0`, `Max Anisotropy: 0-8`, `FXAA: off`, `Enable HW Lighting: off`.
-Your graphics card may not be powerful enough to run the Video Plugin `GLideN64`, try switching to `Rice`.
-Your CPU may not be powerful enough to run the RSP plugins `cxd4 SSSE3` or `z64`, try switching to `RSP HLE`.
+If using the Video Plugin `GLideN64`, lower the graphics settings `Multisampling: 0`, `Max Anisotropy: 0-8`, `FXAA: off`, `Enable HW Lighting: off`. Your graphics card may not be powerful enough to run the plugin, try switching to `Rice`.  
+ 
+If using the Video Plugin `Angrylion Plus`, select a smaller display resolution, and select `Compatibility Mode: Fast`.
+
+Your CPU may not be powerful enough to run the RSP plugins `CXD4` or `z64`, try switching to `RSP HLE`. 
 
 &nbsp;
 
