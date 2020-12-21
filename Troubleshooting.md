@@ -35,7 +35,7 @@ Your CPU may not be powerful enough to run the RSP plugins `CXD4` or `z64`, try 
 The control defaults are loaded from `mupen64plus.cfg` in `C:\Users\[username]\AppData\Roaming\Mupen64Plus\`. Set your Paths and select your Plugins, then press the `Generate Button` or lauch a game and the defaults will be automatically created.
 
 ### Angrylion Plus shows a black screen
-Try using it with the RPS Plugin `cxd4`.
+Try using it with the RPS Plugin `CXD4`.
 
 &nbsp;
 
