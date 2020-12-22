@@ -12,9 +12,9 @@
 ### Plugins
 **Video**
 - [GLideN64](https://github.com/gonetz/GLideN64)  
-- [Rice](https://github.com/mupen64plus/mupen64plus-video-rice)
 - [Glide64](https://github.com/mupen64plus/mupen64plus-video-glide64)
 - [Glide64mk2](https://github.com/mupen64plus/mupen64plus-video-glide64mk2)
+- [Rice](https://github.com/mupen64plus/mupen64plus-video-rice)
 - [Arachnoid](https://github.com/mupen64plus/mupen64plus-video-arachnoid)
 - [Angrylion RDP Plus](https://github.com/ata4/angrylion-rdp-plus)
 
