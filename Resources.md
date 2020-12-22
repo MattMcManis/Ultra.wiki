@@ -11,12 +11,12 @@
 
 ### Plugins
 **Video**
-- [GLideN64](https://github.com/gonetz/GLideN64)  
+- [Angrylion RDP Plus](https://github.com/ata4/angrylion-rdp-plus)
+- [Arachnoid](https://github.com/mupen64plus/mupen64plus-video-arachnoid)
 - [Glide64](https://github.com/mupen64plus/mupen64plus-video-glide64)
 - [Glide64mk2](https://github.com/mupen64plus/mupen64plus-video-glide64mk2)
+- [GLideN64](https://github.com/gonetz/GLideN64)  
 - [Rice](https://github.com/mupen64plus/mupen64plus-video-rice)
-- [Arachnoid](https://github.com/mupen64plus/mupen64plus-video-arachnoid)
-- [Angrylion RDP Plus](https://github.com/ata4/angrylion-rdp-plus)
 
 **Audio**
 - [SDL](https://github.com/mupen64plus/mupen64plus-audio-sdl)
@@ -25,6 +25,5 @@
 - [SDL](https://github.com/mupen64plus/mupen64plus-input-sdl)
 
 **RSP**
-- [RSP HLE](https://github.com/mupen64plus/mupen64plus-rsp-hle)
 - [CXD4](https://github.com/mupen64plus/mupen64plus-rsp-cxd4)
-
+- [RSP HLE](https://github.com/mupen64plus/mupen64plus-rsp-hle)
